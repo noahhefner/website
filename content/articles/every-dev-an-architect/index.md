@@ -2,10 +2,10 @@
 title = "Index"
 date = "2026-02-26T09:25:36-05:00"
 author = ""
-cover = ""
 tags = ["", ""]
 keywords = ["", ""]
-description = ""
+description = "Draft notes on how AI shifts developers from writing code toward architecture."
+aliases = ["/posts/every-dev-an-architect/"]
 showFullContent = false
 readingTime = false
 hideComments = false

@@ -1,6 +1,8 @@
 ---
 title: "Learning Web Development with HTMX"
 date: 2024-09-03T12:45:58-04:00
+description: "How HTMX and Hypermedia Systems changed the way I think about building web applications."
+aliases: ["/posts/htmx/htmx/"]
 draft: False
 ---
 

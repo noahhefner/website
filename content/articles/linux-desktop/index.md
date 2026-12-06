@@ -1,7 +1,9 @@
 ---
 title: "An Unexpected [Linux] Journey"
 date: 2025-12-02T02:33:20Z
-cover: "tux.jpg"
+description: "From Ubuntu 16.04 to a customized Arch setup, a long and unexpected journey through desktop Linux."
+banner: "tux.jpg"
+aliases: ["/posts/linux-desktop/"]
 ---
 
 ## Introduction

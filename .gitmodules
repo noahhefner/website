@@ -7,3 +7,6 @@
 [submodule "themes/terminal"]
 	path = themes/terminal
 	url = https://github.com/panr/hugo-theme-terminal.git
+[submodule "themes/nhefner-hugo"]
+	path = themes/nhefner-hugo
+	url = https://github.com/noahhefner/nhefner-hugo.git

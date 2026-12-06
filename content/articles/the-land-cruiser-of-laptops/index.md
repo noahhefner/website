@@ -1,6 +1,8 @@
 ---
 title: "The Land Cruiser of Laptops"
 date: 2026-01-27T20:51:01+00:00
+description: "Why a 14-year-old ThinkPad T430 still earns its place as a daily driver."
+aliases: ["/posts/the-land-cruiser-of-laptops/"]
 ---
 
 ![100 Series Toyota Land Cruiser](land-cruiser-100.jpg)
@@ -46,7 +48,7 @@ First up were the low-hanging fruit: RAM and storage. My T430 came with a spinni
 
 ![New RAM and Storage](ram-storage.jpg)
 
-I replaced the hard drive with a Samsung SSD and upgraded to a 16GB G.Skill memory kit. I also ditched Windows in favor of Arch Linux, along with a [custom rice I wrote about last month](https://noahhefner.github.io/website/posts/linux-desktop/). With the SSD and a *superior* operating system, the machine now boots in about 10 seconds.
+I replaced the hard drive with a Samsung SSD and upgraded to a 16GB G.Skill memory kit. I also ditched Windows in favor of Arch Linux, along with a [custom rice I wrote about last month](https://noahhefner.github.io/website/articles/linux-desktop/). With the SSD and a *superior* operating system, the machine now boots in about 10 seconds.
 
 ## 7-Row Keyboard Mod
 

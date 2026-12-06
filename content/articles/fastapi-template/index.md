@@ -1,12 +1,14 @@
 ---
 title: "Our FastAPI Project Template"
 date: "2026-05-11T09:41:30-04:00"
-cover: "fastapi-logo.png"
+description: "A scalable FastAPI project layout that keeps APIs organized as they grow."
+banner: "fastapi-logo.png"
+aliases: ["/posts/fastapi-template/"]
 ---
 
-{{< gh-blockquote type="note" >}}
+{{< alert type="note" >}}
 The template repository can be found on GitHub [here](https://github.com/noahhefner/fastapi-template).
-{{< /gh-blockquote >}}
+{{< /alert >}}
 
 FastAPI is a fantastic tool for building REST APIs in Python. However, many tutorials, guides, and project templates set developers up for failure as their APIs grow in scope and complexity. A quick search for “FastAPI project templates” reveals a recurring pattern:
 

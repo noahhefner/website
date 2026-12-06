@@ -1,6 +1,8 @@
 ---
 title: "Switching to Ungoogled Chromium"
 date: 2026-01-11T06:41:29-05:00
+description: "Installing and configuring ungoogled-chromium as a privacy-conscious daily browser."
+aliases: ["/posts/ungoogled-chromium/"]
 ---
 
 There aren’t many real choices when it comes to web browsers these days. Over the past decade or so, Google Chrome has effectively monopolized the market, with most estimates placing its global market share between [60 and 70 percent](https://radar.cloudflare.com/reports/browser-market-share-2025-q1). In addition to obvious anti-consumer concerns, this is especially unsettling for privacy-conscious individuals, as it leaves much of the modern web shaped by a company whose business model is fundamentally at odds with user privacy.

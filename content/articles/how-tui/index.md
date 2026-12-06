@@ -1,9 +1,9 @@
 ---
 title: "Building an AI Tool Without AI"
 date: "2026-08-26T07:28:36-04:00"
-cover: ""
 tags: ["python", "ai", "terminal", "software design"]
-description: ""
+description: "Building a terminal AI assistant by hand, and what the process teaches about software design."
+aliases: ["/posts/how-tui/"]
 draft: true
 ---
 

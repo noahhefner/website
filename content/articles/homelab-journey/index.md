@@ -1,6 +1,8 @@
 ---
 title: Homelab Journey
 date: 2024-01-10T00:40:04-07:00
+description: "How a Raspberry Pi grew into a rack of self-hosted services, Docker containers, and Ansible playbooks."
+aliases: ["/posts/homelab-journey/"]
 ---
 
 ## Humble Beginnings

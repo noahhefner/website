@@ -1,7 +1,9 @@
 ---
 title: Search Agent Optimization
 date: 2026-02-12T12:30:18-05:00
-cover: hal.jpg
+description: "How AI summaries and chatbots could reshape the web, from search engine optimization to search agent optimization."
+banner: hal.jpg
+aliases: ["/posts/ai-and-the-internet/"]
 ---
 
 ## AI Summaries

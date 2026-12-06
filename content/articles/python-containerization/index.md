@@ -2,18 +2,19 @@
 title = "Optimizing Docker Images for Python Applications"
 date = "2025-08-31T12:44:33-04:00"
 author = "Noah Hefner"
-cover = "docker_x_python.drawio.png"
+banner = "docker_x_python.drawio.png"
 tags = ["python", "docker", "uv"]
 keywords = ["python", "docker", "uv", "container"]
 description = "Covers containerizing a basic Python app with Docker and uv, from base image selection to multi-stage builds for a slimmer, faster, and more secure image."
+aliases = ["/posts/python-containerization/"]
 showFullContent = false
 readingTime = false
 hideComments = false
 +++
 
-{{< gh-blockquote type="note" >}}
-Code for this post is in [my GitHub repo for this website](https://github.com/noahhefner/website/tree/main/content/posts/python-containerization).
-{{< /gh-blockquote >}}
+{{< alert type="note" >}}
+Code for this post is in [my GitHub repo for this website](https://github.com/noahhefner/website/tree/main/content/articles/python-containerization).
+{{< /alert >}}
 
 In my day job, I’ve been spending a lot of time working with Docker containers that run Python applications. Along the way, I found myself digging deep into how to optimize these Docker images. In this article, I’ll walk through the steps I took to build what I think is a solid approach to containerizing Python applications.
 
@@ -25,11 +26,11 @@ What does it mean to optimize a Docker image? I see three main focus areas in co
 
 This article will focus more heavily on the first two points, but I will include some security notes as well. We will start with an “unoptimized” image, then progressively enhance it by reducing the build time, reducing the image size, and improving the security of the image.
 
-All code for this article is available in my GitHub website repository [here](https://github.com/noahhefner/website/tree/main/content/posts/python-containerization). If you're following along, all the commands in this article are run from the directory `content/posts/python-containerization` in that repository.
+All code for this article is available in my GitHub website repository [here](https://github.com/noahhefner/website/tree/main/content/articles/python-containerization). If you're following along, all the commands in this article are run from the directory `content/articles/python-containerization` in that repository.
 
-{{< gh-blockquote type="note" >}}
+{{< alert type="note" >}}
 For benchmarking / testing purposes, the Docker build cache was cleared in between builds for each of these images.
-{{< /gh-blockquote >}}
+{{< /alert >}}
 
 ## Example Project
 
@@ -524,9 +525,9 @@ The first stage of this Dockerfile is the "builder" stage. In this stage, we cre
 
 The second stage of the Dockerfile is the "runner" stage. Since we're starting this stage from `python:alpine`, we are excluding the `uv` binary from the first stage. The second stage simply copies over the virtual environment files that were created in the builder stage and execute the script.
 
-{{< gh-blockquote type="note" >}}
+{{< alert type="note" >}}
 When using multi-stage builds for Python containers, ensure that both base images use the same system libraries. For example, if you build a virtual environment using an image based on glibc (such as Ubuntu) and then try to run it on an image based on musl (such as Alpine), you will likely encounter runtime issues.
-{{< /gh-blockquote >}}
+{{< /alert >}}
 
 We can build the image with the following command:
 
