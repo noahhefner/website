@@ -1,13 +1,14 @@
 ---
 title: "Navidrome SSO with Authentik and Caddy"
 date: 2026-10-03T09:19:03-04:00
-cover: authentik-logo.webp
+banner: authentik-logo.webp
 description: A niche tutorial for configuring Single-Sign-On for Navidrome using Authentik and Caddy
+aliases: ["/posts/navidrome_caddy_authentik/"]
 ---
 
-{{< gh-blockquote type="note" >}}
+{{< alert type="note" >}}
 Unlike my usual posts, this guide is primarily for my own reference. SSO is complicated, and when this setup inevitably breaks in some way in 6 months or a year, hopefully this guide will remind me of how the heck everything is put together and aid in the troubleshooting process. Anyways, if you happen to be replicating my exact setup or are interested in deploying Authentik for your own homelab, I hope you find this guide helpful!
-{{< /gh-blockquote >}}
+{{< /alert >}}
 
 ## Intro
 
@@ -65,9 +66,9 @@ Conveniently, Authentik also has a generalized [written guide](https://docs.goau
 }
 ```
 
-{{< gh-blockquote type="note" >}}
+{{< alert type="note" >}}
 I run Caddy inside a Docker container alongside all my other services. They are networked together with a shared Docker network. In the configuration above, `authentik-server:9000` is the container name and port of my Authentik server Docker container. Similarly, `navidrome:4533` is the container name and port of my Navidrome Docker container. Note the use of port `9000` instead of `9443` on the Authentik URL. The connection between Caddy and Authentik uses unencrypted HTTP since Caddy is handling TLS termination.
-{{< /gh-blockquote >}}
+{{< /alert >}}
 
 ## Embedded Outpost
 

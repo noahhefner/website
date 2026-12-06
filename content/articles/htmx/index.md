@@ -3,7 +3,7 @@ title: "Learning Web Development with HTMX"
 date: 2024-09-03T12:45:58-04:00
 description: "How HTMX and Hypermedia Systems changed the way I think about building web applications."
 aliases: ["/posts/htmx/htmx/"]
-draft: False
+banner: "htmx-horse.jpg"
 ---
 
 Earlier this year, I started a side project called Papernote. It is a simple note-taking application that runs in the browser. Like most of my side projects, the actual product was more of a side quest—I just wanted an excuse to learn something new. Since this was a web app, I had to decide on a front-end framework. I had used React and Vue in past projects, so those were out. I had been hearing a lot about a JavaScript library called HTMX, so, having no idea what I was getting myself into, I decided to give it a shot.

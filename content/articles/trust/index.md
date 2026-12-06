@@ -1,6 +1,9 @@
 ---
 title: "On Trusting AI-Generated Software"
 date: 2026-11-23T20:13:43-05:00
+description: "Why trusting software has always meant trusting the people behind it, AI or not."
+banner: cover.gif
+aliases: ["/posts/trust/"]
 ---
 
 *To what extent should one trust a statement that a program is free of Trojan horses? Perhaps it is more important to trust the people who wrote the software.*

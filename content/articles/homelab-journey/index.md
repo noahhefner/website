@@ -3,6 +3,7 @@ title: Homelab Journey
 date: 2024-01-10T00:40:04-07:00
 description: "How a Raspberry Pi grew into a rack of self-hosted services, Docker containers, and Ansible playbooks."
 aliases: ["/posts/homelab-journey/"]
+banner: "rack.jpg"
 ---
 
 ## Humble Beginnings
@@ -34,7 +35,7 @@ A few things I like about Ansible:
 
 The Raspberry Pi is an amazing little computer, but it was beginning to struggle a bit (especially in Nextcloud) running all my containers. In the first of what would be a series of hardware transitions, I transformed my desktop gaming PC into an Ubuntu server. I moved my docker volumes directory to the new drive, ran my Ansible playbooks, and I was up and running again in no time. I purchased a mid-range NVIDIA GPU a few years back, which I utilized for hardware acceleration in [Jellyfin](https://jellyfin.org/), a recent addition to my container fleet.
 
-![more](more.gif)
+{{< image src="more.gif" alt="more" width="full" >}}
 
 This worked well for a time, but I started to miss my desktop and my gaming monitor was collecting dust in the corner of my room. Inspired by an [LTT video on up-cycling old hardware as a home server](https://www.youtube.com/watch?v=zPmqbtKwtgw), I purchased a Dell Optiplex Desktop on Facebook Marketplace for $80. It has a 7th gen Intel i5 and 8GB of DDR3, a solid base on which I could build. I cleaned it up a bit, swapped the spinning disk drive for an SSD, migrated all my containers, and I was good to go. As a bonus, it came with a CD drive which I could use for ripping DVDs and CDs.
 

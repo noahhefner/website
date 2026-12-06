@@ -26,17 +26,9 @@ disableKinds = ["taxonomy", "term"]
     family = "Cascadia Code"
 
   [params.profile]
+    photo = "images/profile.png"
     github = "https://github.com/noahhefner"
-
-[[menus.main]]
-  name = "Articles"
-  pageRef = "/articles"
-  weight = 10
-
-[[menus.main]]
-  name = "About"
-  pageRef = "/"
-  weight = 20
+    linkedin = "https://www.linkedin.com/in/nhefner/"
 
 # The theme has no Chroma stylesheet, so use Hugo's inline highlight styles.
 [markup.highlight]

@@ -3,6 +3,7 @@ title: "The Land Cruiser of Laptops"
 date: 2026-01-27T20:51:01+00:00
 description: "Why a 14-year-old ThinkPad T430 still earns its place as a daily driver."
 aliases: ["/posts/the-land-cruiser-of-laptops/"]
+banner: "land-cruiser-100.jpg"
 ---
 
 ![100 Series Toyota Land Cruiser](land-cruiser-100.jpg)

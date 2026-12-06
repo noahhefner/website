@@ -3,6 +3,7 @@ title: "Thoughts on AI-Assisted Development"
 date: "2026-07-30T10:30:30-04:00"
 description: "A practical framework for using AI coding tools without giving up ownership of the code."
 aliases: ["/posts/ai-tools/"]
+banner: "clankers.jpg"
 ---
 
 AI-assisted coding tools are polarizing, to say the least. On one end of the spectrum, you have the skeptics. Citing concerns around security, code quality, and maintainability, they remain wary of AI’s role in the software development lifecycle. On the other end, you have the "AI bulls," who argue that AI not only makes developers more efficient but will eventually outperform human-centric development altogether.
